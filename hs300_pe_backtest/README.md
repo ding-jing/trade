@@ -90,7 +90,7 @@ python hs300_pe_backtest.py data.csv
 |---|---|
 | `hs300_pe_backtest.py` | 策略与回测主脚本 |
 | `hs300_pe_backtest.png` | 回测结果图表 |
-| `run_log.txt` | 最近一次运行日志 |
+| `run_log.txt` | 最近一次运行日志（本地文件，已加入 `.gitignore`，不入库） |
 | `README.md` | 本文档 |
 
 ## 七、局限与风险提示
